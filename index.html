@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảo tàng 3D Điện Biên Phủ 1954</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="topbar">
+      <div class="brand">BẢO TÀNG ĐIỆN BIÊN PHỦ 1954</div>
+      <div class="top-actions">
+        <button id="voice-btn" type="button" class="active">Voice: Bật</button>
+        <button id="walk-btn" type="button">Góc nhìn 1 (WASD)</button>
+        <button id="overview-btn" type="button">Toàn cảnh</button>
+      </div>
+    </div>
+
+    <div id="hud"></div>
+
+    <aside id="info-panel" class="hidden">
+      <button id="close-panel" type="button">×</button>
+      <div id="info-step"></div>
+      <h2 id="info-title"></h2>
+      <p id="info-date"></p>
+      <p id="info-desc"></p>
+      <ul id="info-points"></ul>
+      <div class="panel-nav">
+        <button id="prev-zone" type="button">← Gian trước</button>
+        <button id="next-zone" type="button">Gian tiếp →</button>
+      </div>
+    </aside>
+
+    <div id="crosshair" class="hidden">+</div>
+    <div id="interact-hint" class="hidden"></div>
+    <div id="walk-tip" class="hidden">Di chuột để xoay • WASD để đi • Click hoặc [E] tương tác • [ESC] thoát/quay lại</div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
